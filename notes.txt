@@ -1,0 +1,13 @@
+Project Summary
+===============
+
+This project contains Python scripts that demonstrate interaction with the Anthropic Claude API.
+
+Files:
+- hello_api.py: A simple example script that makes an API call to Claude Sonnet 4, asking a basic math question ("What is 2 + 2?") and prints the response. Demonstrates basic API usage with the anthropic Python library.
+
+- agent.py: (Contents not yet examined)
+
+Purpose: Appears to be a learning/demonstration project for working with Claude's API, showing how to set up basic communication with the AI model using Python.
+
+Dependencies: Requires the anthropic Python library for API communication.
